@@ -1,0 +1,4 @@
+window.WEDDING_CONFIG = {
+  supabaseUrl: "INSERISCI_SUPABASE_PROJECT_URL",
+  supabaseAnonKey: "INSERISCI_SUPABASE_ANON_KEY"
+};
