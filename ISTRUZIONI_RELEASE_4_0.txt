@@ -1,0 +1,17 @@
+RELEASE 4.0 — GIULIA & ALESSANDRO
+
+MODIFICHE ESEGUITE
+- Rimossa la nota musicale stampata dentro l’immagine dell’invito.
+- Ripristinato il vero comando Musica ON/OFF del sito.
+- Conservati RSVP, Supabase, Turnstile, QR code e pannello admin.
+
+CARICAMENTO SU GITHUB
+1. Estrai tutto lo ZIP.
+2. Carica nella root del repository: index.html, admin.html, config.js, config.example.js, qr-invito.png, qr-invito.svg e gli eventuali file di istruzioni.
+3. Carica anche il file visibile chiamato “nojekyll”.
+4. Dopo il commit, apri su GitHub il file “nojekyll”, premi l’icona della matita e cambia il nome in “.nojekyll” (aggiungi solo il punto iniziale).
+5. Conferma con Commit changes. Il messaggio “This file is hidden” è normale.
+6. Attendi 1–2 minuti e aggiorna il sito con Ctrl+F5.
+
+IMPORTANTE
+Non caricare cartelle Supabase né file SQL: la funzione è già distribuita online.
