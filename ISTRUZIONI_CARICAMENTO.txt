@@ -1,0 +1,25 @@
+RELEASE 3.0 — PACCHETTO PRONTO PER GITHUB PAGES
+
+Carica nella root del repository TUTTI i file presenti in questa cartella.
+Non caricare la cartella stessa e non caricare lo ZIP.
+
+File da sostituire/caricare:
+- index.html
+- admin.html
+- config.js
+- config.example.js
+- qr-invito.png
+- qr-invito.svg
+- .nojekyll
+
+Prima del caricamento elimina dal repository eventuali duplicati come:
+- index(2).html
+- index(1).html
+- download
+
+Non occorre ricaricare la cartella supabase né rieseguire gli script SQL:
+la Edge Function rsvp-submit e la migrazione v2 sono già state configurate su Supabase.
+
+Dopo il commit attendi 1-2 minuti, poi aggiorna il sito con Ctrl+F5.
+Sito: https://alereyxd-design.github.io/giulia-alessandro-wedding/
+Admin: https://alereyxd-design.github.io/giulia-alessandro-wedding/admin.html
