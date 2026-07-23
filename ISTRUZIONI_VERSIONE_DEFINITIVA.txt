@@ -1,0 +1,16 @@
+VERSIONE DEFINITIVA – GIULIA & ALESSANDRO
+
+Caricare nella root del repository GitHub tutti i file di questa cartella, sostituendo quelli esistenti.
+
+File essenziali:
+- index.html
+- invito-senza-nota.jpg
+- admin.html
+- config.js
+- config.example.js
+- qr-invito.png
+- qr-invito.svg
+- .nojekyll
+
+La cartella Supabase non serve: le funzioni backend sono già state pubblicate.
+Dopo il commit attendere il completamento del deployment GitHub Pages e aggiornare con Ctrl+F5.
